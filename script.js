@@ -27,7 +27,7 @@ const pesan =
 const whatsappLink = document.getElementById("whatsappLink");
 
 if (whatsappLink) {
-  whatsappLink.href = `https://wa.me/${081288579450}?text=${encodeURIComponent(pesan)}`;
+  whatsappLink.href = `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
 }
 
 function bukaGaleri(id) {
