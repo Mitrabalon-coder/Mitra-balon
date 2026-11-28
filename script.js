@@ -23,7 +23,7 @@ if (year) year.textContent = new Date().getFullYear();
 
 // GANTI 6281234567890 dengan nomor WhatsApp bisnis Anda.
 // Gunakan kode negara 62 tanpa tanda +, spasi, atau angka 0 di awal.
-const nomorWhatsApp = "628170184883";
+const nomorWhatsApp = "6281288579450";
 const pesan =
   "Halo MITRA BALON, saya ingin bertanya tentang produk dan dekorasi balon.";
 const whatsappLink = document.getElementById("whatsappLink");
