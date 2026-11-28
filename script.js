@@ -21,15 +21,13 @@ if (menuToggle && navigation) {
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
 
-// GANTI 6281234567890 dengan nomor WhatsApp bisnis Anda.
-// Gunakan kode negara 62 tanpa tanda +, spasi, atau angka 0 di awal.
 const nomorWhatsApp = "6281288579450";
 const pesan =
   "Halo MITRA BALON, saya ingin bertanya tentang produk dan dekorasi balon.";
 const whatsappLink = document.getElementById("whatsappLink");
 
 if (whatsappLink) {
-  whatsappLink.href = `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
+  whatsappLink.href = `https://wa.me/${081288579450}?text=${encodeURIComponent(pesan)}`;
 }
 
 function bukaGaleri(id) {
